@@ -1,0 +1,19 @@
+{
+  "kasir": {
+    "versionName": "2.5.4",
+    "versionCode": 39,
+    "apkName": "RentalKu_Kasir_v2.5.4_release.apk",
+    "sizeLabel": "2.34 MB",
+    "downloadUrl": "https://github.com/fizzar99/rentalku/releases/download/v2.5.4/RentalKu_Kasir_v2.5.4_release.apk"
+  },
+  "tv": {
+    "versionName": "2.4.4",
+    "versionCode": 30,
+    "apkName": "RentalKu_TV_v2.4.4_release.apk",
+    "sizeLabel": "1.73 MB",
+    "downloadUrl": "https://github.com/fizzar99/rentalku/releases/download/v2.5.4/RentalKu_TV_v2.4.4_release.apk"
+  },
+  "releasesUrl": "https://github.com/fizzar99/rentalku/releases",
+  "websiteUrl": "https://fizzar99.github.io/rentalku/",
+  "updatedAt": "2026-12-09"
+}

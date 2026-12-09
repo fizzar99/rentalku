@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RentalKu — Billing &amp; Remote Android TV Tanpa PC, Tanpa ADB</title>
+  <meta name="description" content="Aplikasi billing rental konsol &amp; TV dari HP Android lewat Wi-Fi lokal. Layar kunci custom 16:9, remote TV lengkap, rekap pendapatan, dan alarm kontinu — tanpa PC dan tanpa ADB." />
+  <meta property="og:title" content="RentalKu — Billing &amp; Remote Android TV Tanpa PC, Tanpa ADB" />
+  <meta property="og:description" content="Kontrol timer rental, layar kunci wallpaper 16:9, remote TV, &amp; alarm waktu habis langsung dari HP Kasir via Wi-Fi lokal." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-kasir.svg" />
+  <meta name="theme-color" content="#070A11" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="assets/css/mockups.css" />
+  <script src="assets/js/mockups.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <img class="brand-logo" src="assets/img/logo-kasir.svg" alt="Logo RentalKu" width="34" height="34" />
+        <span>RentalKu</span>
+        <span class="brand-ver">v2.5.4</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#fitur" class="hide-sm">Fitur</a>
+        <a href="#kompatibilitas" class="hide-sm">Kompatibilitas</a>
+        <a href="#cara-kerja" class="hide-sm">Cara Kerja</a>
+        <a href="#faq" class="hide-sm">FAQ</a>
+        <a href="#download" class="btn btn-primary btn-nav">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Spacious Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="pill">
+          <span class="pill-dot"></span>
+          <span>100% Wi-Fi Lokal • Tanpa PC • Tanpa ADB</span>
+        </div>
+
+        <h1>Billing &amp; kontrol Android TV langsung dari <span class="accent">HP Kasir.</span></h1>
+        <p class="hero-sub">
+          Atur timer rental, tampilkan pengingat &amp; layar kunci 16:9 di atas HDMI, kendalikan remote TV, hingga alarm waktu habis — berjalan penuh di jaringan Wi-Fi lokal tanpa server.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary btn-hero">
+            <svg class="ic" width="18" height="18"><use href="#ic-download"/></svg>
+            <span>Download Gratis</span>
+          </a>
+          <a href="#fitur" class="btn btn-ghost btn-hero">
+            <span>Jelajahi Tampilan</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="meta-item">Android &amp; Android TV 8.0+</span>
+          <span class="meta-item">Tanpa Iklan &amp; Tanpa Login</span>
+          <span class="meta-item">Data 100% Lokal di HP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Raycast/Linear-style Interactive Product Stage (Replaces crowded 9-grid + 6 feature cards) -->
+    <section class="stage-section" id="fitur">
+      <div class="container">
+        <div class="stage-shell">
+          <div class="stage-toolbar">
+            <div class="device-switch" id="stage-device-switch" role="tablist" aria-label="Pilih Perangkat">
+              <button type="button" class="device-btn active" data-device="kasir">
+                <svg class="ic" width="15" height="15"><use href="#ic-gamepad"/></svg>
+                <span>HP Kasir</span>
+                <span class="device-count">5</span>
+              </button>
+              <button type="button" class="device-btn" data-device="tv">
+                <svg class="ic" width="15" height="15"><use href="#ic-preview"/></svg>
+                <span>Android TV</span>
+                <span class="device-count">4</span>
+              </button>
+            </div>
+
+            <div class="feature-tabs" id="stage-feature-tabs" role="tablist" aria-label="Pilih Fitur"></div>
+          </div>
+
+          <div class="stage-body">
+            <div class="stage-info">
+              <div>
+                <div class="stage-step" id="stage-step">HP KASIR • 01 / 05</div>
+                <h2 class="stage-title" id="stage-title">Kontrol semua unit dalam satu layar</h2>
+                <p class="stage-desc" id="stage-desc"></p>
+                <ul class="stage-points" id="stage-points"></ul>
+              </div>
+
+              <div class="stage-nav-row hide-mobile-stage-nav">
+                <button type="button" class="stage-arrow" id="stage-prev" aria-label="Layar sebelumnya">
+                  <span>← Sebelumnya</span>
+                </button>
+                <button type="button" class="stage-arrow" id="stage-next" aria-label="Layar berikutnya">
+                  <span>Berikutnya →</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="stage-canvas" id="stage-swipe-area">
+              <div class="stage-spotlight"></div>
+              <div class="stage-mount" id="stage-mockup-mount"></div>
+              <div class="stage-mobile-bar">
+                <button type="button" class="stage-mini-arrow" id="stage-prev-m" aria-label="Sebelumnya">←</button>
+                <div class="stage-dots" id="stage-dots"></div>
+                <button type="button" class="stage-mini-arrow" id="stage-next-m" aria-label="Berikutnya">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 3. Clean Unified Compatibility Panel -->
+    <section class="section-pad" id="kompatibilitas">
+      <div class="container">
+        <div class="section-header-center">
+          <div class="section-kicker">Kompatibilitas</div>
+          <h2>Fleksibel untuk campuran merk TV di rentalmu</h2>
+          <p class="section-lead">Tipe tiap unit diatur terpisah di HP Kasir — Android TV maupun TV non-Android tetap terkelola rapi dalam satu aplikasi.</p>
+        </div>
+
+        <div class="compat-panel">
+          <div class="compat-col">
+            <span class="compat-badge compat-full">Kontrol Penuh Otomatis</span>
+            <h3>Android TV &amp; Google TV</h3>
+            <p>Xiaomi, AQUA, TCL, Coocaa, Polytron, Sony, Sharp, Changhong, &amp; STB Android TV.</p>
+            <ul class="check-list">
+              <li>Overlay sisa waktu di atas HDMI</li>
+              <li>Layar kunci 16:9 saat waktu habis</li>
+              <li>Remote TV 4×4 &amp; wallpaper custom</li>
+            </ul>
+          </div>
+
+          <div class="compat-col">
+            <span class="compat-badge compat-vidaa">Timer + 1-Tap VIDAA</span>
+            <h3>Hisense VIDAA OS</h3>
+            <p>Untuk Smart TV Hisense berbasis VIDAA (non-Android) yang tidak memasang APK.</p>
+            <ul class="check-list">
+              <li>Timer, simpanan, &amp; rekap penuh di HP</li>
+              <li>Alarm kontinu berbunyi &amp; bergetar</li>
+              <li>Pintasan 1-tap buka aplikasi VIDAA</li>
+            </ul>
+          </div>
+
+          <div class="compat-col">
+            <span class="compat-badge compat-manual">Mode Timer &amp; Billing</span>
+            <h3>TV LED Biasa / Monitor</h3>
+            <p>Cocok untuk TV non-smart, Samsung Tizen, LG webOS, atau monitor gaming.</p>
+            <ul class="check-list">
+              <li>Hitung mundur akurat + pengingat</li>
+              <li>Alarm waktu habis anti-lupa</li>
+              <li>Rekap pendapatan &amp; simpanan waktu</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 4. Minimalist 3-Step Workflow -->
+    <section class="section-pad" id="cara-kerja">
+      <div class="container">
+        <div class="section-header-center">
+          <div class="section-kicker">Cara Kerja</div>
+          <h2>Siap operasional dalam 3 langkah</h2>
+          <p class="section-lead">Pastikan HP Kasir dan Android TV terhubung ke jaringan Wi-Fi yang sama.</p>
+        </div>
+
+        <div class="workflow-grid">
+          <div class="workflow-step">
+            <div class="workflow-num">01</div>
+            <h3>Pasang APK di HP &amp; TV</h3>
+            <p>Install <strong>RentalKu Kasir</strong> di HP Android kasir, lalu pasang <strong>RentalKu TV</strong> di Android TV lewat aplikasi <em>Downloader</em> atau flashdisk.</p>
+          </div>
+          <div class="workflow-step">
+            <div class="workflow-num">02</div>
+            <h3>Aktifkan 1 Izin Overlay</h3>
+            <p>Buka <strong>RentalKu TV</strong> → pilih <em>Buka Pengaturan Overlay</em> → izinkan tampil di atas aplikasi lain. Tanpa PC, tanpa ADB, tanpa Aksesibilitas.</p>
+          </div>
+          <div class="workflow-step">
+            <div class="workflow-num">03</div>
+            <h3>Pindai &amp; Pairing</h3>
+            <p>Di HP Kasir tekan <strong>+ Tambah TV</strong> → <strong>Pindai TV</strong> → masukkan kode 6 digit di layar TV. Lanjutkan <em>Pairing Remote TV</em> bila ingin kontrol tombol TV.</p>
+          </div>
+        </div>
+
+        <div class="subtle-note">
+          <span class="subtle-note-tag">Tips Operasional</span>
+          <span>Atur baterai <em>RentalKu Kasir</em> ke <strong>Tidak ada pembatasan</strong> agar alarm selalu tepat waktu saat layar HP terkunci. Bila HP kasir mati saat TV terkunci, tekan <strong>OK/Enter 7× cepat</strong> di remote TV untuk buka kunci darurat.</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 5. Focused Download Anchor -->
+    <section class="section-pad" id="download">
+      <div class="container">
+        <div class="download-shell">
+          <div class="section-header-center" style="margin-bottom: 28px;">
+            <div class="section-kicker">Unduh Aplikasi</div>
+            <h2>Mulai gunakan RentalKu sekarang</h2>
+            <p class="section-lead" style="margin-bottom: 0;">Rilis publik gratis tanpa iklan dan tanpa biaya langganan. Untuk update, cukup install APK baru langsung di atas versi lama.</p>
+          </div>
+
+          <div class="download-grid">
+            <div class="dl-card primary">
+              <div>
+                <div class="dl-head">
+                  <span class="dl-tag">HP Android Kasir</span>
+                  <span class="dl-ver" id="kasir-ver">v2.5.4 • 2.34 MB</span>
+                </div>
+                <div class="dl-app-row">
+                  <img class="dl-app-icon" src="assets/img/logo-kasir.svg" alt="Ikon RentalKu Kasir" width="46" height="46" />
+                  <div>
+                    <div class="dl-title">RentalKu Kasir</div>
+                    <div class="dl-pkg">id.rentalps.kasir • Android 8.0+</div>
+                  </div>
+                </div>
+                <p class="dl-desc">Pusat kontrol timer unit, remote TV 4×4, tema wallpaper 16:9, simpanan waktu, rekap pendapatan, &amp; alarm waktu habis.</p>
+              </div>
+              <a id="kasir-download-btn" class="btn btn-primary btn-full" href="https://github.com/fizzar99/rentalku/releases/latest" rel="noopener">
+                <svg class="ic" width="18" height="18"><use href="#ic-download"/></svg>
+                <span>Download APK Kasir</span>
+              </a>
+            </div>
+
+            <div class="dl-card">
+              <div>
+                <div class="dl-head">
+                  <span class="dl-tag dl-tag-neutral">Android TV / Google TV</span>
+                  <span class="dl-ver" id="tv-ver">v2.4.4 • 1.73 MB</span>
+                </div>
+                <div class="dl-app-row">
+                  <img class="dl-app-icon" src="assets/img/logo-tv.svg" alt="Ikon RentalKu TV" width="46" height="46" />
+                  <div>
+                    <div class="dl-title">RentalKu TV</div>
+                    <div class="dl-pkg">id.rentalps.tv • Android TV 8.0+</div>
+                  </div>
+                </div>
+                <p class="dl-desc">Penerima sinyal Wi-Fi lokal di TV untuk menampilkan notifikasi pengingat di atas HDMI dan layar kunci otomatis 16:9.</p>
+              </div>
+              <a id="tv-download-btn" class="btn btn-secondary btn-full" href="https://github.com/fizzar99/rentalku/releases/latest" rel="noopener">
+                <svg class="ic" width="18" height="18"><use href="#ic-download"/></svg>
+                <span>Download APK TV</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="cmd-bar">
+            <div class="cmd-label">Link langsung untuk aplikasi <strong>Downloader</strong> di Android TV:</div>
+            <div class="cmd-copy-row">
+              <code class="cmd-code" id="tv-url-preview">github.com/fizzar99/rentalku/releases/download/v2.5.4/RentalKu_TV_v2.4.4_release.apk</code>
+              <button type="button" class="btn btn-secondary btn-inline" id="copy-tv-url">Salin Link</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Minimalist Hairline FAQ -->
+    <section class="section-pad faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header-center">
+          <div class="section-kicker">Tanya Jawab</div>
+          <h2>Pertanyaan umum</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Apakah RentalKu harus selalu terhubung ke internet?</summary>
+            <p>Tidak. Komunikasi antara HP Kasir dan Android TV berjalan 100% lewat jaringan Wi-Fi lokal (LAN). Seluruh fitur tetap jalan lancar walau internet ISP sedang putus.</p>
+          </details>
+          <details>
+            <summary>Apakah data pendapatan dan pelanggan tersimpan di cloud?</summary>
+            <p>Tidak sama sekali. Seluruh data unit, simpanan waktu, dan rekap pendapatan tersimpan lokal di memori internal HP Kasir tanpa akun, tanpa pelacak, dan tanpa iklan.</p>
+          </details>
+          <details>
+            <summary>Bagaimana cara memperbarui aplikasi tanpa kehilangan data?</summary>
+            <p>Unduh APK versi terbaru dari halaman ini lalu pasang langsung menimpa aplikasi lama (jangan di-uninstall). Seluruh unit, pairing TV, simpanan, dan rekap pendapatan tetap utuh.</p>
+          </details>
+          <details>
+            <summary>Muncul peringatan Play Protect / Sumber tidak dikenal saat install?</summary>
+            <p>Hal tersebut normal untuk pemasangan APK langsung di luar Play Store. Pilih <em>Izinkan dari sumber ini</em> atau <em>Tetap install</em>, dan pastikan hanya mengunduh dari rilis resmi halaman ini.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo-kasir.svg" alt="" width="24" height="24" class="footer-logo" />
+        <span>Crafted by fizzar • RentalKu</span>
+      </div>
+      <div class="footer-links">
+        <a id="releases-link" href="https://github.com/fizzar99/rentalku/releases" rel="noopener">GitHub Releases</a>
+        <a href="privacy.html">Kebijakan Privasi</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Link APK TV berhasil disalin!</div>
+</body>
+</html>
